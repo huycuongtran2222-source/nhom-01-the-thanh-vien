@@ -21,3 +21,15 @@ def chon_hang_the():
     """
     hang = input("Nhập hạng thẻ thành viên A hoặc B: ").strip().upper()
     return hang
+
+def chon_hang_the():
+    """Nhận thông tin người dùng nhập lựa chọn hạng thẻ thành viên.
+
+    Args:
+        None.
+
+    Returns:
+        Hạng thẻ thành viên người dùng nhập vào.
+    """
+    hang = input("Nhập hạng thẻ thành viên A hoặc B: ").strip().upper()
+    return hang
